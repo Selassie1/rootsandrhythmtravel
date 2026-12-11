@@ -43,6 +43,15 @@ export default function ChristmasTheme() {
           0%, 100% { opacity: 0.55; }
           50% { opacity: 1; }
         }
+        @keyframes rr-sleigh {
+          0% { transform: translateX(110vw); }
+          45% { transform: translateX(-60vw); }
+          100% { transform: translateX(-60vw); }
+        }
+        @keyframes rr-bob {
+          0%, 100% { transform: translateY(0) rotate(-3deg); }
+          50% { transform: translateY(-14px) rotate(2deg); }
+        }
       `}</style>
 
       {/* Thin red and gold festive line along the top edge */}
@@ -54,6 +63,26 @@ export default function ChristmasTheme() {
           animation: "rr-twinkle 3s ease-in-out infinite",
         }}
       />
+
+      {/* Father Christmas and his reindeer flying across the screen */}
+      <div
+        className="absolute left-0 top-[14%] whitespace-nowrap"
+        style={{ transform: "translateX(110vw)", animation: "rr-sleigh 30s linear 4s infinite" }}
+      >
+        <div
+          className="flex items-end gap-1 drop-shadow-[0_0_10px_rgba(255,255,255,0.35)]"
+          style={{ fontSize: "clamp(28px, 4vw, 52px)", animation: "rr-bob 2.4s ease-in-out infinite" }}
+        >
+          <span>🦌</span>
+          <span>🦌</span>
+          <span>🦌</span>
+          <span className="relative ml-2">
+            <span className="absolute -top-[0.55em] left-[0.2em]">🎅</span>
+            <span>🛷</span>
+          </span>
+          <span className="ml-1 text-[0.5em] opacity-80">✨✨</span>
+        </div>
+      </div>
 
       {flakes.map((f, i) => (
         <span
