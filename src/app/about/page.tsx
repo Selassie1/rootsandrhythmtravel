@@ -40,7 +40,7 @@ export default function AboutPage() {
           alt="Roots and Rhythm Story"
           fill
           priority
-          unoptimized
+          
           className="object-cover"
         />
         {/* Subtle bottom fade only — no top bar */}
@@ -157,8 +157,7 @@ export default function AboutPage() {
               alt="Elikem — Founder of Roots & Rhythm"
               fill
               className="object-cover transition-transform duration-1000 group-hover:scale-105"
-              unoptimized
-            />
+
             {/* Elite Image Gradient Overlay */}
             <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
             
