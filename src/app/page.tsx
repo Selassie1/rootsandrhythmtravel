@@ -42,6 +42,12 @@ export default function Home() {
       <ThreadsVideoSection />
       <MissionPhilosophy />
       <HomeFAQ />
+        <section className="mx-auto my-10 max-w-4xl rounded-2xl border border-[#B8860B]/40 bg-[#B8860B]/10 px-6 py-8 text-center text-white">
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#B8860B]">Play &amp; learn</p>
+        <h2 className="mt-3 font-serif text-2xl sm:text-3xl">How well do you know Ghana?</h2>
+        <p className="mx-auto mt-3 max-w-2xl text-sm text-white/80 sm:text-base">Take our free 10-question trivia quiz on Ghana&apos;s history, culture, food and places, then challenge your friends to beat your score.</p>
+        <a href="/game" className="mt-6 inline-block rounded-full bg-[#B8860B] px-6 py-3 text-sm font-semibold text-black">Play the quiz</a>
+      </section>
       <NewsletterCTA />
       <Footer />
     </main>
