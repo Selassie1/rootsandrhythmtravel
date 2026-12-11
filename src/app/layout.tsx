@@ -7,6 +7,7 @@ import CookieConsent from "@/components/CookieConsent";
 import { CurrencyProvider } from "@/context/CurrencyContext";
 import { CartProvider } from "@/context/CartContext";
 import CartDrawer from "@/components/CartDrawer";
+import ChristmasTheme from "@/components/ChristmasTheme";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -114,6 +115,7 @@ export default function RootLayout({
           </CartProvider>
         </CurrencyProvider>
         <CookieConsent />
+        <ChristmasTheme />
       </body>
     </html>
   );
