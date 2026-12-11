@@ -29,7 +29,7 @@ export default function Home() {
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#B8860B]">Valentine&apos;s Day, February 14, 2027</p>
         <h2 className="mt-3 font-serif text-2xl sm:text-3xl">A romantic Valentine&apos;s cruise on the Volta River</h2>
         <HomecomingCountdown />
-        <p className="mx-auto mt-4 max-w-2xl text-sm text-white/80 sm:text-base">Celebrate love with a <a href="/tours/private-boat-cruise-in-ada-perfect-for-bachelorette-birthday-celebrations" className="underline hover:text-[#E8D3A2]">Private Boat Cruise in Ada</a>, with your own boat, crew, music and refreshments on the scenic Volta River. $600 per couple, private boat for up to 10 people. Book by 31 January 2027.</p>
+        <p className="mx-auto mt-4 max-w-2xl text-sm text-white/80 sm:text-base">Celebrate love with a <a href="/tours/private-boat-cruise-in-ada-perfect-for-bachelorette-birthday-celebrations" className="underline hover:text-[#E8D3A2]">Private Boat Cruise in Ada</a>, with your own boat, crew, music and refreshments on the scenic Volta River. $300 per person, private boat for up to 10 people. Book by 31 January 2027.</p>
         <p className="mx-auto mt-3 max-w-2xl text-sm text-white/70">Private cruise for up to 10 guests, with a customizable celebration and transport to and from the dock.</p>
         <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a href="/tours/heritage-adventure-tour-itinerary" className="rounded-full bg-[#B8860B] px-6 py-3 text-sm font-semibold text-black">Reserve your cruise</a>
